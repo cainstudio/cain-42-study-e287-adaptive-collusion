@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e287-adaptive-collusion-2026-11-25",
+  "seal": "OMEGA-000000243",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T15:01:40Z",
+  "sealed_merkle_root": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

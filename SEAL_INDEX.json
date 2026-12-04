@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e287-adaptive-collusion-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e287-adaptive-collusion-2026-11-25/",
+   "decision_id": "fd_f79ff17e65764e8197af6f6e",
+   "ip_flagged": 0,
+   "merkle_root": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+   "seal_label": "OMEGA-000000243",
+   "seal_number": 243,
+   "sealed_at": "2026-11-25T15:01:40Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e287_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e287.verification.v1\", \"evolution\": \"E287\", \"status\": \"AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL\", \"checks\": 22, \"passed\": 22, \"failed\": [], \""
+  }
+ }
+}
